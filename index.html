@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- adapte taille pr mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sport et transition écologique</title>
+
+  <!-- reset en premier : Bootstrap et mon css passent par-dessus -->
+  <link href="reset.css" rel="stylesheet">
+  <!-- ccs bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- mon css (general.css en premier car il contient les variables) -->
+  <link href="general.css" rel="stylesheet">
+  <link href="header.css" rel="stylesheet">
+  <link href="footer.css" rel="stylesheet">
+
+  <!-- js bootstrap -->
+  <!-- defer -> le script attend que toute la page soit chargée avant de s'exécuter -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body class="page">
+
+  <nav class="barre-nav">
+    <!-- classes Bootstrap :
+         d-flex = éléments côte à côte
+         flex-wrap = passent à la ligne si l'écran est trop petit
+         justify-content-center = centrés
+         gap-2 = espace entre les boutons
+         py-2 = marge intérieure en haut et en bas -->
+    <div class="conteneur d-flex flex-wrap justify-content-center gap-2 py-2">
+
+      <!-- active = page actuelle (bouton en blanc) -->
+      <a href="index.html" class="btn btn-outline-light btn-sm active" aria-current="page">Accueil</a>
+
+      <!-- menu déroulant -->
+      <div class="dropdown">
+        <!-- btn-outline-light = bouton avec juste un contour blanc
+             dropdown-toggle = ajoute la petite flèche
+             data-bs-toggle="dropdown" = dit au JS de Bootstrap d'ouvrir le menu au clic
+             aria-expanded = indique aux lecteurs d'écran si le menu est ouvert (Bootstrap le met à jour) -->
+        <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Externalités
+        </button>
+        <!-- la liste est cachée tant qu'on n'a pas cliqué -->
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="externalite-emploi.html">Emploi</a></li>
+          <li><a class="dropdown-item" href="externalite-environnement.html">Environnement</a></li>
+          <li><a class="dropdown-item" href="externalite-individus.html">Individus</a></li>
+        </ul>
+      </div>
+
+      <a href="reglementation.html" class="btn btn-outline-light btn-sm">Réglementation</a>
+
+      <!-- pareil pour questionnaires -->
+      <div class="dropdown">
+        <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Questionnaires
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="questionnaire1.html">Questionnaire 1</a></li>
+          <li><a class="dropdown-item" href="questionnaire2.html">Questionnaire 2</a></li>
+          <li><a class="dropdown-item" href="questionnaire3.html">Questionnaire 3</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- le fond bleu prend toute la largeur, le .conteneur à l'intérieur centre le texte -->
+  <header class="entete">
+    <div class="conteneur">
+      <h1 class="entete-titre">Sport et transition écologique</h1>
+    </div>
+  </header>
+
+  <main class="conteneur contenu">
+    <h2 class="titre-section">Présentation de l'étude</h2>
+    <p>Cette étude a deux objectifs :</p>
+    <ul>
+      <li>Comprendre la transition écologique et le développement durable du sport.</li>
+      <li>Connaître les attentes des habitants sur la prise en charge des transports vers les manifestations sportives.</li>
+    </ul>
+  </main>
+
+  <footer class="pied-de-page">
+    <div class="conteneur">
+      <p class="pied-de-page-texte">SAÉ S1 456 - BUT Informatique - Groupe E</p>
+    </div>
+  </footer>
+
+</body>
+</html>

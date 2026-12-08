@@ -1,0 +1,12 @@
+.pied-de-page {
+  padding: calc(var(--espace) * 1.5) 0;
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.pied-de-page-texte {
+  margin: 0;
+  opacity: 0.85;
+}

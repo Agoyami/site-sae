@@ -1,0 +1,48 @@
+.barre-nav {
+  background-color: var(--bleu);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);  /* rgba = couleur + transparence (0 à 1) */
+}
+
+/* Bootstrap colore les boutons avec des variables --bs-btn-... : on les remplace.
+   de base : fond bleu, texte blanc
+   hover (souris dessus) et active (page actuelle ou menu ouvert) : fond blanc, texte bleu */
+.barre-nav .btn {
+  --bs-btn-bg: var(--bleu);
+  --bs-btn-color: var(--blanc);
+  --bs-btn-border-color: var(--blanc);
+  --bs-btn-hover-bg: var(--blanc);
+  --bs-btn-hover-color: var(--bleu);
+  --bs-btn-hover-border-color: var(--blanc);
+  --bs-btn-active-bg: var(--blanc);
+  --bs-btn-active-color: var(--bleu);
+  --bs-btn-active-border-color: var(--blanc);
+}
+
+/* page actuelle dans un menu déroulant : notre bleu au lieu de celui de Bootstrap */
+.barre-nav .dropdown-menu {
+  --bs-dropdown-link-active-bg: var(--bleu);
+}
+
+.entete {
+  padding: calc(var(--espace) * 3) 0;
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+  text-align: center;
+}
+
+.entete-titre {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .entete {
+    padding: calc(var(--espace) * 5) 0;
+  }
+
+  .entete-titre {
+    font-size: 3rem;
+  }
+}

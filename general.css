@@ -1,0 +1,61 @@
+/* variables : on les réutilise partout avec var(--nom) */
+:root {
+  --bleu: #000091;
+  --bleu-fonce: #000060;
+  --blanc: #ffffff;
+  --rouge: #e1000f;
+  --couleur-texte: #1e1e2e;
+  --couleur-fond: #f5f5fa;
+  --espace: 1rem;                  /* 1rem = taille du texte de base (16px) */
+  --largeur-max: 960px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;               /* 100vh = toute la hauteur de l'écran */
+  margin: 0;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.conteneur {
+  width: 100%;                     /* sinon le contenu rétrécit dans la page en flexbox */
+  max-width: var(--largeur-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--espace);
+  padding-right: var(--espace);
+}
+
+.contenu {
+  flex: 1;                         /* prend toute la place libre : pousse le pied de page en bas */
+  padding-top: calc(var(--espace) * 3);   /* calc() = calcul : 3 × 1rem */
+  padding-bottom: calc(var(--espace) * 3);
+}
+
+.titre-section {
+  margin: 0 0 var(--espace);       /* haut, côtés, bas : espace seulement en dessous */
+  padding-left: 0.75rem;
+  border-left: 5px solid var(--rouge);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--bleu);
+}
+
+.sous-titre {
+  margin: calc(var(--espace) * 2) 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--bleu-fonce);
+}
+
+/* media query : s'applique seulement si l'écran fait au moins 768px de large */
+@media (min-width: 768px) {
+  .titre-section {
+    font-size: 1.75rem;
+  }
+}
