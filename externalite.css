@@ -1,0 +1,69 @@
+.carte{
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-top: 4px solid var(--bleu);
+    border-radius: 0px;
+    padding: 16px;
+}
+
+.externalite{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+@media (min-width: 600px) {
+  .externalite {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (min-width: 992px) {
+  .externalite {
+    grid-template-columns: repeat(4, 1fr); 
+}
+}
+
+.contenu, main{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.titre {
+    color: var(--blanc);
+}
+
+.en-tete{
+    background-color: var(--bleu);
+    padding: 32px 16px;
+}
+
+.en-tete p{
+    color: var(--blanc);
+    font-size: 1.2rem;
+}
+
+body{
+    margin: 0;
+    background-color: var(--blanc);
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+.externalite p{
+    font-size: 1rem;
+}
+
+.source{
+    font-size: 1.0rem;
+    margin-top: 2rem;
+    color: var(--rouge);
+}
+
+.titre1{
+    font-family:"Sora", system-ui, sans-serif;
+    letter-spacing: -.01em;
+    margin-top: 32px;
+    color: var(--bleu);
+}

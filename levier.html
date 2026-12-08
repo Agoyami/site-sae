@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leviers</title>
+    <link rel="stylesheet" href="./levier.css">
+    <link rel="stylesheet" href="./general.css">
+    <link rel="stylesheet" href="./footer.css">
+    <link rel="stylesheet" href="./header.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+</head>
+<body>
+    <header class="en-tete">
+        <nav class="barre-nav">
+            <!-- classes Bootstrap :
+                d-flex = éléments côte à côte
+                flex-wrap = passent à la ligne si l'écran est trop petit
+                justify-content-center = centrés
+                gap-2 = espace entre les boutons
+                py-2 = marge intérieure en haut et en bas -->
+            <div class="conteneur d-flex flex-wrap justify-content-center gap-2 py-2">
+
+            <!-- active = page actuelle (bouton en blanc) -->
+            <a href="index.html" class="btn btn-outline-light btn-sm active" aria-current="page">Accueil</a>
+
+            <!-- menu déroulant -->
+            <div class="dropdown">
+                <!-- btn-outline-light = bouton avec juste un contour blanc
+                    dropdown-toggle = ajoute la petite flèche
+                    data-bs-toggle="dropdown" = dit au JS de Bootstrap d'ouvrir le menu au clic
+                    aria-expanded = indique aux lecteurs d'écran si le menu est ouvert (Bootstrap le met à jour) -->
+                <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Externalités
+                </button>
+                <!-- la liste est cachée tant qu'on n'a pas cliqué -->
+                <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="externalite-emploi.html">Emploi</a></li>
+                <li><a class="dropdown-item" href="externalite-environnement.html">Environnement</a></li>
+                <li><a class="dropdown-item" href="externalite-individus.html">Individus</a></li>
+                </ul>
+            </div>
+
+            <a href="reglementation.html" class="btn btn-outline-light btn-sm">Réglementation</a>
+
+            <!-- pareil pour questionnaires -->
+            <div class="dropdown">
+                <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Questionnaires
+                </button>
+                <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="questionnaire1.html">Questionnaire 1</a></li>
+                <li><a class="dropdown-item" href="questionnaire2.html">Questionnaire 2</a></li>
+                <li><a class="dropdown-item" href="questionnaire3.html">Questionnaire 3</a></li>
+                </ul>
+            </div>
+            </div>
+        </nav>
+        <div class="contenu">
+            <h1 class="titre">Comment venir au match sans alourdir la facture carbone ?</h1>
+            <p>Quatre leviers pour les organisateurs</p>
+        </div>
+    </header>
+    <main>
+        <div class="milieu">
+            <h2 class="titre1">Les leviers pour les organisateurs :</h2>
+                <div class="leviers">
+                    <article class="carte">
+                        <h3 class="titre1">Choisir un lieu accessible</h3>
+                        <p>Site desservi par les transports en commun.</p>
+                    </article>
+                    <article class="carte">
+                        <h3 class="titre1">Equiper les vélos</h3>
+                        <p>Parkings à vélo sécurisés à l’entrée.</p>
+                    </article>
+                    <article class="carte">
+                        <h3 class="titre1">Récompenser le bas carbone</h3>
+                        <p>Réduction sur présentation d’un billet de train.</p>
+                    </article>
+                    <article class="carte">
+                        <h3 class="titre1">Mesurer pour agir</h3>
+                        <p>Estimer l’empreinte avec le Coach Climat événements.</p>
+                    </article>
+                </div>    
+            <section aria-labelledby="titre-simu">
+                <h2 class="titre1">Simulateur : quel trajet émet le moins ?</h2>
+                    <p>Distance : 30 km aller simple, soit 60 km aller-retour</p>
+                    <div class="ligne">
+                        <span>Voiture, 1 personne</span>
+                        <strong>15,4 kg CO₂e</strong>
+                    </div>
+                    <div class="barre barre-max" style="width: 100%"></div>
+                    <div class="ligne">
+                        <span>Covoiturage, 4 personnes</span>
+                        <strong>3,8 kg CO₂e</strong>
+                    </div>
+                    <div class="barre" style="width: 25%"></div>
+                    <div class="ligne">
+                        <span>Autocar</span>
+                        <strong>2,3 kg CO₂e</strong>
+                    </div>
+                    <div class="barre" style="width: 15%"></div>
+                    <div class="ligne">
+                        <span>Train régional (TER)</span>
+                        <strong>1,7 kg CO₂e</strong>
+                    </div>
+                    <div class="barre" style="width: 11%"></div>
+                    <div class="ligne">
+                        <span>TGV</span>
+                        <strong>0,2 kg CO₂e</strong>
+                    </div>
+                    <div class="barre" style="width: 2%"></div>
+                    <div class="ligne">
+                        <span>Vélo / marche </span>
+                        <strong>0 kg CO₂e</strong>
+                    </div>
+                    <div class="barre" style="width: 1%"></div>
+            </section>
+        </div>
+        <p class="source">Source : ADEME, Base Empreinte sur le site https://base-empreinte.ademe.fr/</p>
+    </main>
+    <footer class="pied-de-page">
+        <div class="conteneur">
+            <p class="pied-de-page-texte">SAÉ S1 456 - BUT Informatique - Groupe E</p>
+        </div>
+    </footer>
+</body>
+</html>
