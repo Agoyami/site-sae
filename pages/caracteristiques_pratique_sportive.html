@@ -4,16 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Caractéristiques de la participation aux compétitions sportives</title>
-    <link rel="stylesheet" href="caracteristiques_pratique_sportive.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/caracteristiques_pratique_sportive.css">
+
 </head>
 <body>
-    <header>
-        <h1> titre </h1>
-        <li>
-            <ul>liens</ul>
-        </li>
+    <header class="header-hero">
+        <nav class="barre-nav">
+            <!-- classes Bootstrap :
+                d-flex = éléments côte à côte
+                flex-wrap = passent à la ligne si l'écran est trop petit
+                justify-content-center = centrés
+                gap-2 = espace entre les boutons
+                py-2 = marge intérieure en haut et en bas -->
+            <div class="container d-flex flex-wrap justify-content-center gap-2 py-2">
+
+            <!-- btn-light = bouton blanc plein : c'est la page actuelle -->
+            <a href="../index.html" class="btn btn-light btn-sm">Accueil</a>
+            </div>
+        </nav>
     </header>
-        <main id="contenu-principal" aria-labelledby="titre-page">
+        <main id="contenu-principal" class="container" aria-labelledby="titre-page">
         <!-- En-tête éditorial du contenu principal -->
         <header class="hero-pratique">
             <p class="sur-titre">Données &amp; observatoire • France</p>
@@ -53,7 +67,7 @@
 
         <!-- Section 1 : Niveaux et profils de pratique -->
         <section id="profils-pratique" aria-labelledby="titre-profils">
-            <h2 id="titre-profils">1. Une pratique majoritaire mais marquée par des écarts</h2>
+            <h2 id="titre-profils">Une pratique majoritaire mais marquée par des écarts</h2>
             <p>
             Selon le <strong>Baromètre de la pratique sportive 2025 de l’INJEP</strong> (4 010 répondants de
             15 ans et plus, juin-juillet 2025 — dans la continuité de l’enquête ENPPS 2020), près de
@@ -96,7 +110,7 @@
 
         <!-- Section 2 : Disciplines, lieux et motivations -->
         <section id="modalites-pratique" aria-labelledby="titre-modalites">
-            <h2 id="titre-modalites">2. Disciplines, lieux de pratique et motivations</h2>
+            <h2 id="titre-modalites">Disciplines, lieux de pratique et motivations</h2>
             <p>
             Les données INSEE montrent que la pratique s’appuie largement sur des activités autonomes et
             des espaces ouverts, avant tout pour préserver sa santé et son bien-être.
@@ -136,7 +150,7 @@
 
         <!-- Section 3 : Sport fédéral et compétitions -->
         <section id="sport-federal" aria-labelledby="titre-federal">
-            <h2 id="titre-federal">3. Licences, fédérations et pratique compétitive</h2>
+            <h2 id="titre-federal">Licences, fédérations et pratique compétitive</h2>
             <p>
             Si l’INSEE relève que seuls 3 sportifs réguliers sur 10 possèdent une licence fédérale et que
             20 % des pratiquants participent à des compétitions officielles ou rassemblements (37 % chez
@@ -146,10 +160,7 @@
             </p>
 
             <div class="tableau-conteneur">
-            <div class="titre-tableau" id="titre-tableau-licences">
-                Repères sur les licences sportives en France (INJEP / Ministère des Sports)
-            </div>
-            <table aria-labelledby="titre-tableau-licences">
+            <table>
                 <thead>
                 <tr>
                     <th scope="col">Indicateur / Discipline</th>
@@ -191,10 +202,13 @@
                 </tbody>
             </table>
             </div>
+            <p class="legende-tableau">Repères sur les licences sportives en France (INJEP / Ministère des Sports)</p>
         </section>
-        </main>
+    </main>
     <footer>
-
+        <div class="container">
+        <p>SAÉ S1 456 - BUT Informatique - Groupe E</p>
+        </div>
     </footer>
 </body>
 </html>

@@ -15,11 +15,24 @@
 
 <nav class="barre-nav">
 
-  <div class="container d-flex flex-wrap justify-content-center gap-2 py-2">
+  <div class="conteneur d-flex flex-wrap justify-content-center gap-2 py-2">
 
-    <a href="../index.html" class="btn btn-light btn-sm">Accueil</a>
+    <!-- active = page actuelle (bouton en blanc) -->
+    <a href="index.html" class="btn btn-outline-light btn-sm active" aria-current="page">Accueil</a>
 
     <!-- menu déroulant -->
+    <div class="dropdown">
+          <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Sport & Enjeux
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./pages/pratique-sportive.html">Pratique sportive en France</a></li>
+            <li><a class="dropdown-item" href="./pages/competitions.html">Participation aux compétitions</a></li>
+            <li><a class="dropdown-item" href="./pages/reglementation.html">Réglementation transports</a></li>
+            <li><a class="dropdown-item" href="./pages/leviers-action.html">Leviers d'actions écologiques</a></li>
+          </ul>
+      </div>
+        
     <div class="dropdown">
 
       <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -27,25 +40,27 @@
       </button>
       <!-- la liste est cachée tant qu'on n'a pas cliqué -->
       <ul class="dropdown-menu">
-        <li><a class="dropdown-item" href="externalite-environnementale.html">Environnementales</a></li>
-        <li><a class="dropdown-item" href="externalite-sociale.html">Sociales</a></li>
-        <li><a class="dropdown-item" href="externalite-economique.html">Économiques</a></li>
+        <li><a class="dropdown-item" href="../pages/externalite_emploi.html">Emploi</a></li>
+        <li><a class="dropdown-item" href="../pages/externalite_environnement.html">Environnement</a></li>
+        <li><a class="dropdown-item" href="../pages/">Individus</a></li>
       </ul>
     </div>
 
-    <a href="reglementation.html" class="btn btn-outline-light btn-sm">Réglementation</a>
-
     <!-- pareil pour questionnaires -->
-    <div class="dropdown">
+  <div class="dropdown">
       <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
         Questionnaires
       </button>
       <ul class="dropdown-menu">
-        <li><a class="dropdown-item" href="questionnaire_habitant.html">Habitants</a></li>
-        <li><a class="dropdown-item" href="questionnaire_entreprise.html">Entreprises et associations</a></li>
-        <li><a class="dropdown-item" href="questionnaire_mairie.html">Mairies</a></li>
+        <li><a class="dropdown-item" href="../pages/questionnaire_habitant.html">Questionnaire Habitant</a></li>
+        <li><a class="dropdown-item" href="../pages/questionnaire_mairie.html">Questionnaire Mairie</a></li>
+        <li><a class="dropdown-item" href="../pages/questionnaire_entreprise.html">Questionnaire Organisation</a></li>
       </ul>
     </div>
+
+    
+    <a href="../pages/reglementation.html" class="btn btn-outline-light btn-sm">Administration</a>
+
   </div>
 </nav>
 

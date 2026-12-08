@@ -11,15 +11,14 @@
   <!-- ccs bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- mon css (general.css en premier car il contient les variables) -->
-<<<<<<< Updated upstream
+
   <link href="general.css" rel="stylesheet">
   <link href="header.css" rel="stylesheet">
   <link href="footer.css" rel="stylesheet">
-=======
+
   <link href="./css/general.css" rel="stylesheet">
   <link href="./css/header.css" rel="stylesheet">
   <link href="./css/footer.css" rel="stylesheet">
->>>>>>> Stashed changes
 
   <!-- js bootstrap -->
   <!-- defer -> le script attend que toute la page soit chargée avant de s'exécuter -->
@@ -37,38 +36,51 @@
     <div class="conteneur d-flex flex-wrap justify-content-center gap-2 py-2">
 
       <!-- active = page actuelle (bouton en blanc) -->
-      <a href="index.html" class="btn btn-outline-light btn-sm active" aria-current="page">Accueil</a>
+      <a href="./index.html" class="btn btn-outline-light btn-sm active" aria-current="page">Accueil</a>
 
       <!-- menu déroulant -->
+      <div class="dropdown">
+            <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Sport & Enjeux
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./pages/pratique-sportive.html">Pratique sportive en France</a></li>
+              <li><a class="dropdown-item" href="./pages/competitions.html">Participation aux compétitions</a></li>
+              <li><a class="dropdown-item" href="./pages/reglementation.html">Réglementation transports</a></li>
+              <li><a class="dropdown-item" href="./pages/leviers-action.html">Leviers d'actions écologiques</a></li>
+            </ul>
+        </div>
+          
       <div class="dropdown">
         <!-- btn-outline-light = bouton avec juste un contour blanc
              dropdown-toggle = ajoute la petite flèche
              data-bs-toggle="dropdown" = dit au JS de Bootstrap d'ouvrir le menu au clic
              aria-expanded = indique aux lecteurs d'écran si le menu est ouvert (Bootstrap le met à jour) -->
-        <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-          Externalités
-        </button>
+        <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Externalités</button>
+        
         <!-- la liste est cachée tant qu'on n'a pas cliqué -->
         <ul class="dropdown-menu">
-          <li><a class="dropdown-item" href="externalite-emploi.html">Emploi</a></li>
-          <li><a class="dropdown-item" href="externalite-environnement.html">Environnement</a></li>
-          <li><a class="dropdown-item" href="externalite-individus.html">Individus</a></li>
+          <li><a class="dropdown-item" href="./pages/externalite_emploi.html">Emploi</a></li>
+          <li><a class="dropdown-item" href="./pages/externalite_environnement.html">Environnement</a></li>
+          <li><a class="dropdown-item" href="./pages/">Individus</a></li>
         </ul>
       </div>
 
-      <a href="reglementation.html" class="btn btn-outline-light btn-sm">Réglementation</a>
-
       <!-- pareil pour questionnaires -->
-      <div class="dropdown">
+    <div class="dropdown">
         <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
           Questionnaires
         </button>
         <ul class="dropdown-menu">
-          <li><a class="dropdown-item" href="questionnaire1.html">Questionnaire 1</a></li>
-          <li><a class="dropdown-item" href="questionnaire2.html">Questionnaire 2</a></li>
-          <li><a class="dropdown-item" href="questionnaire3.html">Questionnaire 3</a></li>
+          <li><a class="dropdown-item" href="./pages/questionnaire_habitant.html">Questionnaire Habitant</a></li>
+          <li><a class="dropdown-item" href="./pages/questionnaire_mairie.html">Questionnaire Mairie</a></li>
+          <li><a class="dropdown-item" href="./pages/questionnaire_entreprise.html">Questionnaire Organisation</a></li>
         </ul>
       </div>
+
+      
+      <a href="./pages/reglementation.html" class="btn btn-outline-light btn-sm">Administration</a>
+
     </div>
   </nav>
 

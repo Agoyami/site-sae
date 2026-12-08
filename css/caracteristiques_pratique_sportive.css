@@ -1,24 +1,24 @@
 /* ==========================================================================
-   1. Variables & base mobile-first (écrans < 640px)
+   Caractéristiques pratique sportive — adapté à general.css et header.css
    ========================================================================== */
+
 :root {
-  --bg: #ffffff;
-  --surface: #f7f9fb;
-  --text: #18202a;
-  --muted: #4b5a6b;
-  --accent: #0f52ba;
-  --border: #dce3ec;
-  --radius: 10px;
+  --bg: var(--blanc);
+  --surface: var(--couleur-fond);
+  --text: var(--couleur-texte);
+  --muted: #4a4a68;
+  --accent: var(--bleu);
+  --accent-fonce: var(--bleu-fonce);
+  --bordure: rgba(0, 0, 145, 0.16);
+  --radius: calc(var(--espace) * 0.625); /* 10px si --espace = 1rem */
 }
 
-#contenu-principal {
-  width: 100%;
-  max-width: 1040px;
-  margin-inline: auto;
-  padding: 1.5rem 1rem 3rem;
+/* Harmonisation avec <main> et .container de general.css */
+#contenu-principal.container {
+  max-width: var(--largeur-max);
+  padding-top: calc(var(--espace) * 2);
+  padding-bottom: calc(var(--espace) * 3.5);
   color: var(--text);
-  background: var(--bg);
-  font-size: 1rem;
 }
 
 .sr-only {
@@ -29,25 +29,30 @@
   white-space: nowrap;
 }
 
-/* En-tête éditorial */
+/* En-tête éditorial (distinct du <header> global de header.css) */
 .hero-pratique {
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--border);
+  padding: calc(var(--espace) * 1.5);
+  background-color: var(--bg);
+  border: 1px solid var(--bordure);
+  border-left: 5px solid var(--accent);
+  border-radius: var(--radius);
 }
 
 .sur-titre {
-  margin: 0 0 0.4rem;
+  margin: 0 0 calc(var(--espace) * 0.4);
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--rouge);
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
 
-h1 {
-  margin: 0 0 0.6rem;
-  font-size: 1.65rem;
+.hero-pratique h1 {
+  margin: 0 0 calc(var(--espace) * 0.6);
+  font-size: 1.75rem;
+  font-weight: 700;
   line-height: 1.2;
+  color: var(--accent-fonce);
 }
 
 .chapo {
@@ -56,31 +61,31 @@ h1 {
   color: var(--muted);
 }
 
-/* Sections & titres */
-section {
-  margin-top: 2rem;
+/* Sections & sous-titres (conserve le style h2 de general.css) */
+#contenu-principal section {
+  margin-top: calc(var(--espace) * 2.5);
 }
 
-h2 {
-  margin: 0 0 0.65rem;
-  font-size: 1.25rem;
-  line-height: 1.3;
+#contenu-principal h2 {
+  margin-bottom: calc(var(--espace) * 0.85);
 }
 
-h3 {
-  margin: 0 0 0.45rem;
+#contenu-principal h3 {
+  margin: 0 0 calc(var(--espace) * 0.45);
   font-size: 1.05rem;
+  font-weight: 700;
   line-height: 1.35;
+  color: var(--accent-fonce);
 }
 
-ul,
-ol {
-  margin: 0.4rem 0 0;
-  padding-left: 1.2rem;
+#contenu-principal ul,
+#contenu-principal ol {
+  margin: calc(var(--espace) * 0.4) 0 0;
+  padding-left: calc(var(--espace) * 1.2);
 }
 
-li + li {
-  margin-top: 0.3rem;
+#contenu-principal li + li {
+  margin-top: calc(var(--espace) * 0.3);
 }
 
 /* KPIs : 1 colonne par défaut sur mobile */
@@ -90,35 +95,36 @@ li + li {
   margin: 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.75rem;
+  gap: calc(var(--espace) * 0.85);
 }
 
 .kpi-carte {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: var(--bg);
+  border: 1px solid var(--bordure);
   border-radius: var(--radius);
-  padding: 1rem;
+  padding: var(--espace);
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: calc(var(--espace) * 0.25);
 }
 
 .kpi-valeur {
-  font-size: 1.65rem;
+  font-size: 1.75rem;
   font-weight: 700;
   color: var(--accent);
   line-height: 1.15;
 }
 
 .kpi-libelle {
-  font-size: 0.92rem;
-  font-weight: 500;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
 }
 
 .kpi-source {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--muted);
-  margin-top: 0.2rem;
+  margin-top: calc(var(--espace) * 0.2);
 }
 
 /* Blocs multi-colonnes : empilés sur mobile */
@@ -126,18 +132,19 @@ li + li {
 .trois-colonnes {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
-  margin-top: 1rem;
+  gap: calc(var(--espace) * 1.25);
+  margin-top: var(--espace);
 }
 
 /* Encadré */
 .encadre-note {
-  margin-top: 1.25rem;
-  padding: 0.85rem 1rem;
-  background: var(--surface);
-  border-left: 4px solid var(--accent);
+  margin-top: calc(var(--espace) * 1.25);
+  padding: calc(var(--espace) * 0.9) var(--espace);
+  background: var(--bg);
+  border: 1px solid var(--bordure);
+  border-left: 4px solid var(--rouge);
   border-radius: 0 var(--radius) var(--radius) 0;
-  font-size: 0.92rem;
+  font-size: 0.95rem;
 }
 
 .encadre-note p {
@@ -146,46 +153,68 @@ li + li {
 
 /* Tableau : défilement horizontal fluide sur petit écran */
 .tableau-conteneur {
-  margin: 1.25rem 0 0;
+  margin: calc(var(--espace) * 1.25) 0 0;
   overflow-x: auto;
+  background: var(--bg);
+  border: 1px solid var(--bordure);
+  border-radius: var(--radius);
 }
 
-figcaption {
+.tableau-conteneur figcaption {
   font-size: 0.85rem;
   color: var(--muted);
-  margin-bottom: 0.5rem;
+  padding: calc(var(--espace) * 0.75) var(--espace) 0;
 }
 
-table {
+.tableau-conteneur table {
   width: 100%;
   min-width: 520px;
   border-collapse: collapse;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
 }
 
-th,
-td {
+.tableau-conteneur th,
+.tableau-conteneur td {
   text-align: left;
-  padding: 0.65rem 0.75rem;
-  border-bottom: 1px solid var(--border);
+  padding: calc(var(--espace) * 0.65) calc(var(--espace) * 0.75);
+  border-bottom: 1px solid var(--bordure);
   vertical-align: top;
 }
 
-thead th {
+.tableau-conteneur thead th {
   background: var(--surface);
-  font-weight: 600;
+  color: var(--accent-fonce);
+  font-weight: 700;
+}
+
+.tableau-conteneur tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* =========================
+   Légende sous le tableau
+   ========================= */
+.legende-tableau {
+  margin: calc(var(--espace) * 0.5) 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
 /* ==========================================================================
-   2. Tablette (à partir de 640px)
+   Tablette / desktop (aligné sur 768px de general.css et header.css)
    ========================================================================== */
-@media (min-width: 640px) {
-  #contenu-principal {
-    padding: 2rem 1.5rem 3.5rem;
+@media (min-width: 768px) {
+  #contenu-principal.container {
+    padding-top: calc(var(--espace) * 3);
+    padding-bottom: calc(var(--espace) * 4);
   }
 
-  h1 {
-    font-size: 2.05rem;
+  .hero-pratique {
+    padding: calc(var(--espace) * 2);
+  }
+
+  .hero-pratique h1 {
+    font-size: 2.25rem;
   }
 
   .chapo {
@@ -194,38 +223,26 @@ thead th {
 
   .kpis-grille {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1rem;
+    gap: var(--espace);
   }
 
   .deux-colonnes {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
+    gap: calc(var(--espace) * 1.5);
   }
 
   .trois-colonnes {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
+    gap: calc(var(--espace) * 1.5);
   }
 }
 
 /* ==========================================================================
-   3. Ordinateur / grand écran (à partir de 1024px)
+   Grand écran (à partir de 1024px)
    ========================================================================== */
 @media (min-width: 1024px) {
-  #contenu-principal {
-    padding: 2.5rem 2rem 4rem;
-  }
-
-  h1 {
-    font-size: 2.45rem;
-  }
-
-  section {
-    margin-top: 2.75rem;
-  }
-
-  h2 {
-    font-size: 1.45rem;
+  #contenu-principal section {
+    margin-top: calc(var(--espace) * 3);
   }
 
   .kpis-grille {
@@ -244,13 +261,13 @@ thead th {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  table {
+  .tableau-conteneur table {
     min-width: 0;
     font-size: 0.95rem;
   }
 
-  th,
-  td {
-    padding: 0.75rem 0.9rem;
+  .tableau-conteneur th,
+  .tableau-conteneur td {
+    padding: calc(var(--espace) * 0.75) calc(var(--espace) * 0.9);
   }
 }

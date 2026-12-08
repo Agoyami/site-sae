@@ -1,9 +1,3 @@
-:root {
-    --bleu: #0b6b66; 
-    --rouge: #b23a0e;
-    --fond: #ffffff;
-    --bordure: #c9d3d8
-}
 
 .ligne {
     display: flex; 
@@ -19,35 +13,91 @@
     background: var(--rouge); 
 }
 
-.lieu{
-    background: var(--fond-carte);
+.carte{
+    background: var(--fond);
     border: 1px solid var(--bordure);
-    border-radius: 12px;
+    border-top: 4px solid var(--bleu);
+    border-radius: 0px;
     padding: 16px;
 }
 
-.velos{
-    background: var(--fond-carte);
-    border: 1px solid var(--bordure);
-    border-radius: 12px;
-    padding: 16px;
-}
-
-.reduc{
-    background: var(--fond-carte);
-    border: 1px solid var(--bordure);
-    border-radius: 12px;
-    padding: 16px;
-}
-
-.mesure{
-    background: var(--fond-carte);
-    border: 1px solid var(--bordure);
-    border-radius: 12px;
-    padding: 16px;
-}
-
-.mesure h3 {
+.carte h3 {
   margin: 0 0 4px;
-  font-size: 1rem;
+  font-size: 1.4rem;
+}
+
+.carte p {
+  margin: 0;
+}
+
+.leviers {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 600px) {
+  .leviers {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (min-width: 992px) {
+  .leviers {
+    grid-template-columns: repeat(4, 1fr); 
+}
+}
+
+.en-tete{
+    background-color: var(--bleu);
+    padding: 32px 16px;
+}
+
+.en-tete p{
+    color: var(--blanc);
+    font-size: 1.2rem;
+}
+
+body{
+    margin: 0;
+    background-color: var(--fond);
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+h1,h2,h3{
+    font-family:"Sora", system-ui, sans-serif;
+    letter-spacing: -.01em;
+    color: var(--bleu);
+}
+
+.contenu, main{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.titre1{
+    font-family:"Sora", system-ui, sans-serif;
+    letter-spacing: -.01em;
+    color: var(--bleu);
+    margin-top: 32px;
+}
+
+.titre{
+    font-family:"Sora", system-ui, sans-serif;
+    letter-spacing: -.01em;
+    color: var(--blanc);
+    font-size: 2.2rem;
+}
+
+footer{
+    margin-top: 2rem;
+    color: var(--rouge);
+}
+
+.source{
+    font-size: 1.0rem;
+    margin-top: 2rem;
+    color: var(--rouge);
 }
