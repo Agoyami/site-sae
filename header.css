@@ -3,14 +3,18 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);  /* rgba = couleur + transparence (0 à 1) */
 }
 
-/* Bootstrap colore les boutons avec des variables --bs-btn-... :
-   on les remplace pour que le bouton reste pareil au survol (hover) et au clic (active) */
+/* Bootstrap colore les boutons avec des variables --bs-btn-... : on les remplace.
+   de base : fond bleu, texte blanc
+   hover (souris dessus) et active (page actuelle ou menu ouvert) : fond blanc, texte bleu */
 .barre-nav .btn {
-  --bs-btn-hover-bg: transparent;
-  --bs-btn-hover-color: var(--blanc);
+  --bs-btn-bg: var(--bleu);
+  --bs-btn-color: var(--blanc);
+  --bs-btn-border-color: var(--blanc);
+  --bs-btn-hover-bg: var(--blanc);
+  --bs-btn-hover-color: var(--bleu);
   --bs-btn-hover-border-color: var(--blanc);
-  --bs-btn-active-bg: transparent;
-  --bs-btn-active-color: var(--blanc);
+  --bs-btn-active-bg: var(--blanc);
+  --bs-btn-active-color: var(--bleu);
   --bs-btn-active-border-color: var(--blanc);
 }
 
