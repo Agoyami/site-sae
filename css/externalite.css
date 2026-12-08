@@ -44,11 +44,25 @@
     font-size: 1.2rem;
 }
 
-body{
-    margin: 0;
-    background-color: var(--blanc);
-    font-family: system-ui, sans-serif;
-    line-height: 1.6;
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--blanc);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.contenu, main {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+main {
+  flex: 1;
 }
 
 .externalite p{

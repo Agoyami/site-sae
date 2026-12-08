@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Caractéristiques de la participation aux compétitions sportives</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" defer></script>
+
     <link rel="stylesheet" href="../css/general.css">
     <link rel="stylesheet" href="../css/header.css">
     <link rel="stylesheet" href="../css/footer.css">
@@ -13,19 +15,58 @@
 </head>
 <body>
     <header class="header-hero">
+       
         <nav class="barre-nav">
-            <!-- classes Bootstrap :
-                d-flex = éléments côte à côte
-                flex-wrap = passent à la ligne si l'écran est trop petit
-                justify-content-center = centrés
-                gap-2 = espace entre les boutons
-                py-2 = marge intérieure en haut et en bas -->
-            <div class="container d-flex flex-wrap justify-content-center gap-2 py-2">
-
-            <!-- btn-light = bouton blanc plein : c'est la page actuelle -->
-            <a href="../index.html" class="btn btn-light btn-sm">Accueil</a>
+    
+          <div class="conteneur d-flex flex-wrap justify-content-center gap-2 py-2">
+      
+            <!-- active = page actuelle (bouton en blanc) -->
+            <a href="../index.html" class="btn btn-outline-light btn-sm active" aria-current="page">Accueil</a>
+      
+            <!-- menu déroulant -->
+            <div class="dropdown">
+                  <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Sport & Enjeux
+                  </button>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="../pages/caracteristiques_pratique_sportive.html">Pratique sportive en France</a></li>
+                    <li><a class="dropdown-item" href="../pages/participation_sportive.html">Participation aux compétitions</a></li>
+                    <li><a class="dropdown-item" href="../pages/reglementation.html">Réglementation transports</a></li>
+                    <li><a class="dropdown-item" href="../pages/leviers_action.html">Leviers d'actions écologiques</a></li>
+                  </ul>
+              </div>
+                
+            <div class="dropdown">
+    
+              <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Externalités
+              </button>
+              <!-- la liste est cachée tant qu'on n'a pas cliqué -->
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="../pages/externalite_emploi.html">Emploi</a></li>
+                <li><a class="dropdown-item" href="../pages/externalite_environnement.html">Environnement</a></li>
+                <li><a class="dropdown-item" href="../pages/externalite_individus.html">Individus</a></li>
+              </ul>
             </div>
+      
+            <!-- pareil pour questionnaires -->
+          <div class="dropdown">
+              <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Questionnaires
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="../pages/questionnaire_habitant.html">Questionnaire Habitant</a></li>
+                <li><a class="dropdown-item" href="../pages/questionnaire_mairie.html">Questionnaire Mairie</a></li>
+                <li><a class="dropdown-item" href="../pages/questionnaire_entreprise.html">Questionnaire Organisation</a></li>
+              </ul>
+            </div>
+      
+            
+            <a href="../pages/partie_administration_stats.html" class="btn btn-outline-light btn-sm">Administration</a>
+      
+          </div>
         </nav>
+        
     </header>
         <main id="contenu-principal" class="container" aria-labelledby="titre-page">
         <!-- En-tête éditorial du contenu principal -->
@@ -205,10 +246,10 @@
             <p class="legende-tableau">Repères sur les licences sportives en France (INJEP / Ministère des Sports)</p>
         </section>
     </main>
-    <footer>
+    <footer class="pied-de-page">
         <div class="container">
-        <p>SAÉ S1 456 - BUT Informatique - Groupe E</p>
+          <p class="pied-de-page-texte">SAÉ S1 456 - BUT Informatique - Groupe E</p>
         </div>
-    </footer>
+      </footer>
 </body>
 </html>

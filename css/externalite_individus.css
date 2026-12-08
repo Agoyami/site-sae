@@ -1,0 +1,233 @@
+
+:root {
+  --bleu: #000091;
+  --bleu-fonce: #000060;
+  --blanc: #ffffff;
+  --rouge: #e1000f;
+  --couleur-texte: #1e1e2e;
+  --couleur-fond: #f5f5fa;
+  --espace: 1rem;
+  --largeur-max: 960px;
+}
+
+.grand-titre {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    text-align: center;
+    padding: 45px 20px;
+    margin: 0;
+    font-size: 38px;
+    letter-spacing: 2px;
+    border-radius: 15px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.container-principal {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 25px;
+}
+
+.barre-nav {
+  background-color: var(--bleu-fonce);
+  padding: 12px;
+}
+
+.barre-nav a,
+.barre-nav button {
+  text-decoration: none;
+}
+
+.intro {
+  background-color: var(--bleu);
+  color: white;
+  padding: 45px;
+  border-radius: 15px;
+  margin-bottom: 35px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.intro h2 {
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+.intro p {
+  font-size: 17px;
+}
+
+.intro .sous-titre {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.container-principal > div:not(.intro) {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: 31%;
+  min-height: 145px;
+  margin: 1%;
+  padding: 25px 15px;
+  background-color: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.container-principal > div:not(.intro) h2 {
+  color: var(--bleu);
+  font-size: 30px;
+  margin: 0;
+}
+
+.container-principal > div:not(.intro) p {
+  margin-bottom: 0;
+}
+
+.section {
+  background-color: white;
+  padding: 30px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.section h2 {
+  color: var(--bleu);
+  font-size: 25px;
+  border-left: 5px solid var(--rouge);
+  padding-left: 12px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.section h3 {
+  color: var(--bleu-fonce);
+}
+
+.ligne-stat {
+  margin-bottom: 22px;
+}
+
+.ligne-stat p {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.barre {
+  background-color: #e5e5ee;
+  width: 100%;
+  height: 17px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progression {
+  background-color: var(--bleu);
+  height: 17px;
+  border-radius: 20px;
+}
+
+.progression85 {
+  width: 85%;
+}
+
+.progression80 {
+  width: 80%;
+}
+
+.progression72 {
+  width: 72%;
+}
+
+.progression67 {
+  width: 67%;
+}
+
+.progression57 {
+  width: 57%;
+}
+
+/* SOURCES */
+
+.sources,
+.Sources {
+  color: #666666;
+  font-size: 13px;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+details {
+  background-color: #f5f5fa;
+  padding: 18px;
+  border-radius: 10px;
+  border-left: 4px solid var(--bleu);
+}
+
+summary {
+  color: var(--bleu);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details p {
+  margin-top: 15px;
+}
+
+.pied-de-page {
+  background-color: var(--bleu-fonce);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.pied-de-page-texte {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .container-principal {
+    padding: 20px 12px;
+  }
+
+  .container-principal > div:not(.intro) {
+    display: block;
+    width: 100%;
+    margin: 15px 0;
+  }
+
+  .intro {
+    padding: 25px;
+  }
+
+  .intro h2 {
+    font-size: 24px;
+  }
+
+  .section {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+}
+
+.container-principal + h1 {
+    color: white !important;
+    background-color: var(--bleu-fonce);
+}
