@@ -18,6 +18,11 @@
   --bs-btn-active-border-color: var(--blanc);
 }
 
+/* page actuelle dans un menu déroulant : notre bleu au lieu de celui de Bootstrap */
+.barre-nav .dropdown-menu {
+  --bs-dropdown-link-active-bg: var(--bleu);
+}
+
 .entete {
   padding: calc(var(--espace) * 3) 0;
   background-color: var(--bleu-fonce);
