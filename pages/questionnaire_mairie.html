@@ -3,43 +3,294 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Questionnaire habitants</title>
+  <meta name="description" content="Questionnaire pour les habitants : épreuve souhaitée, lieu, budget et mode de transport.">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Questionnaire habitants</title>
 </head>
 <body>
-  <main class="container">
-    <h1>Questionnaire pour les habitants</h1>
-    <p>Quelques minutes pour nous dire si vous aimeriez assister à une épreuve sportive et comment vous voudriez vous y rendre. Tous les champs sont obligatoires.</p>
+<main class="container py-4">
+  <h1 class="h2">Questionnaire : les habitants</h1>
+  <p>Quelques minutes pour nous dire si vous aimeriez assister à une épreuve sportive et comment vous voudriez vous y rendre. Tous les champs sont obligatoires.</p>
 
-    <form id="form-habitants">
-      <fieldset class="profil">
-        <legend>Votre profil</legend>
+  <!-- novalidate : on laisse Bootstrap et notre JS gérer la validation -->
+  <form id="form-habitants" class="needs-validation" novalidate>
 
-        <label for="commune">Votre commune</label>
-        <select id="commune" name="commune" required>
+    <fieldset class="mb-4">
+      <legend class="titre-section">Votre profil</legend>
+      <!-- row + col-md-6 : 2 colonnes sur ordinateur, 1 seule sur mobile -->
+      <div class="row g-3">
+      <div class="col-md-6">
+        <label for="commune" class="form-label">Votre commune</label>
+        <select class="form-select" id="commune" name="commune" required>
           <option value="" selected disabled>Choisir…</option>
+          <option value="Belle Vie en Auge">Belle Vie en Auge</option>
+          <option value="Beuvillers">Beuvillers</option>
+          <option value="La Boissière">La Boissière</option>
+          <option value="Cambremer">Cambremer</option>
+          <option value="Castillon-en-Auge">Castillon-en-Auge</option>
+          <option value="Cernay">Cernay</option>
+          <option value="Coquainvilliers">Coquainvilliers</option>
+          <option value="Cordebugle">Cordebugle</option>
+          <option value="Courtonne-la-Meurdrac">Courtonne-la-Meurdrac</option>
+          <option value="Courtonne-les-Deux-Églises">Courtonne-les-Deux-Églises</option>
+          <option value="Fauguernon">Fauguernon</option>
+          <option value="Firfol">Firfol</option>
+          <option value="La Folletière-Abenon">La Folletière-Abenon</option>
+          <option value="Fumichon">Fumichon</option>
+          <option value="Glos">Glos</option>
+          <option value="Hermival-les-Vaux">Hermival-les-Vaux</option>
+          <option value="L&#x27;Hôtellerie">L&#x27;Hôtellerie</option>
+          <option value="La Houblonnière">La Houblonnière</option>
+          <option value="Lessard-et-le-Chêne">Lessard-et-le-Chêne</option>
           <option value="Lisieux">Lisieux</option>
-
-
+          <option value="Lisores">Lisores</option>
+          <option value="Livarot-Pays-d&#x27;Auge">Livarot-Pays-d&#x27;Auge</option>
+          <option value="Marolles">Marolles</option>
+          <option value="Méry-Bissières-en-Auge">Méry-Bissières-en-Auge</option>
+          <option value="Le Mesnil-Eudes">Le Mesnil-Eudes</option>
+          <option value="Le Mesnil-Guillaume">Le Mesnil-Guillaume</option>
+          <option value="Le Mesnil-Simon">Le Mesnil-Simon</option>
+          <option value="Mézidon Vallée d&#x27;Auge">Mézidon Vallée d&#x27;Auge</option>
+          <option value="Les Monceaux">Les Monceaux</option>
+          <option value="Montreuil-en-Auge">Montreuil-en-Auge</option>
+          <option value="Moyaux">Moyaux</option>
+          <option value="Notre-Dame-de-Livaye">Notre-Dame-de-Livaye</option>
+          <option value="Notre-Dame-d&#x27;Estrées-Corbon">Notre-Dame-d&#x27;Estrées-Corbon</option>
+          <option value="Orbec">Orbec</option>
+          <option value="Ouilly-du-Houley">Ouilly-du-Houley</option>
+          <option value="Ouilly-le-Vicomte">Ouilly-le-Vicomte</option>
+          <option value="Le Pin">Le Pin</option>
+          <option value="Le Pré-d&#x27;Auge">Le Pré-d&#x27;Auge</option>
+          <option value="Prêtreville">Prêtreville</option>
+          <option value="Rocques">Rocques</option>
+          <option value="Saint-Denis-de-Mailloc">Saint-Denis-de-Mailloc</option>
+          <option value="Saint-Désir">Saint-Désir</option>
+          <option value="Saint-Germain-de-Livet">Saint-Germain-de-Livet</option>
+          <option value="Saint-Jean-de-Livet">Saint-Jean-de-Livet</option>
+          <option value="Saint-Martin-de-Bienfaite-la-Cressonnière">Saint-Martin-de-Bienfaite-la-Cressonnière</option>
+          <option value="Saint-Martin-de-la-Lieue">Saint-Martin-de-la-Lieue</option>
+          <option value="Saint-Martin-de-Mailloc">Saint-Martin-de-Mailloc</option>
+          <option value="Saint-Ouen-le-Pin">Saint-Ouen-le-Pin</option>
+          <option value="Saint-Pierre-des-Ifs">Saint-Pierre-des-Ifs</option>
+          <option value="Saint-Pierre-en-Auge">Saint-Pierre-en-Auge</option>
+          <option value="Val-de-Vie">Val-de-Vie</option>
+          <option value="Valorbiquet">Valorbiquet</option>
+          <option value="La Vespière-Friardel">La Vespière-Friardel</option>
         </select>
-
-        <label for="sexe">Sexe</label>
-        <select id="sexe" name="sexe" required>
+        <div class="invalid-feedback">Merci de choisir une réponse.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="sexe" class="form-label">Sexe</label>
+        <select class="form-select" id="sexe" name="sexe" required>
           <option value="" selected disabled>Choisir…</option>
           <option value="Femme">Femme</option>
           <option value="Homme">Homme</option>
           <option value="Non précisé">Non précisé</option>
         </select>
-
-        <label for="tranche-age">Tranche d'age</label>
-        <select name="tranche-age" name="tranche-age" required>
-            <option value="" selected disabled>Choisir...</option>
-            <option value="18-24">18-24 ans</option>
-            <option value="25-39">25-39 ans</option>
-            <option value="40-39">25-39 ans</option>
+        <div class="invalid-feedback">Merci de choisir une réponse.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="tranche_age" class="form-label">Tranche d'âge</label>
+        <select class="form-select" id="tranche_age" name="tranche_age" required>
+          <option value="" selected disabled>Choisir…</option>
+          <option value="18-24 ans">18-24 ans</option>
+          <option value="25-39 ans">25-39 ans</option>
+          <option value="40-54 ans">40-54 ans</option>
+          <option value="55-64 ans">55-64 ans</option>
+          <option value="65 ans et +">65 ans et +</option>
         </select>
+        <div class="invalid-feedback">Merci de choisir une réponse.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="csp" class="form-label">Catégorie socioprofessionnelle</label>
+        <select class="form-select" id="csp" name="csp" required>
+          <option value="" selected disabled>Choisir…</option>
+          <option value="Agriculteurs exploitants">Agriculteurs exploitants</option>
+          <option value="Artisans, commerçants, chefs d&#x27;entreprise">Artisans, commerçants, chefs d&#x27;entreprise</option>
+          <option value="Cadres et prof. intellectuelles sup.">Cadres et prof. intellectuelles sup.</option>
+          <option value="Professions intermédiaires">Professions intermédiaires</option>
+          <option value="Employés">Employés</option>
+          <option value="Ouvriers">Ouvriers</option>
+          <option value="Retraités">Retraités</option>
+          <option value="Autres sans activité professionnelle">Autres sans activité professionnelle</option>
+        </select>
+        <div class="invalid-feedback">Merci de choisir une réponse.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="structure_familiale" class="form-label">Situation familiale</label>
+        <select class="form-select" id="structure_familiale" name="structure_familiale" required>
+          <option value="" selected disabled>Choisir…</option>
+          <option value="Personne seule">Personne seule</option>
+          <option value="Couple sans enfant">Couple sans enfant</option>
+          <option value="Couple avec enfant(s)">Couple avec enfant(s)</option>
+          <option value="Famille monoparentale">Famille monoparentale</option>
+          <option value="Vit chez ses parents">Vit chez ses parents</option>
+        </select>
+        <div class="invalid-feedback">Merci de choisir une réponse.</div>
+      </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="mb-4">
+      <legend class="titre-section">Votre pratique et vos déplacements</legend>
+      <div class="row g-3">
+      <div class="col-md-6">
+        <fieldset>
+          <legend class="fs-6">Êtes-vous adhérent d'une association ?</legend>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="adherent_asso" id="adherent_asso-0" value="Oui" required>
+            <label class="form-check-label" for="adherent_asso-0">Oui</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="adherent_asso" id="adherent_asso-1" value="Non" required>
+            <label class="form-check-label" for="adherent_asso-1">Non</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="col-md-6">
+        <fieldset>
+          <legend class="fs-6">Assistez-vous déjà à des épreuves via votre association ?</legend>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="assiste_deja" id="assiste_deja-0" value="Oui" required>
+            <label class="form-check-label" for="assiste_deja-0">Oui</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="assiste_deja" id="assiste_deja-1" value="Non" required>
+            <label class="form-check-label" for="assiste_deja-1">Non</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="col-md-6">
+        <label for="transport_disponible" class="form-label">Quel moyen de transport avez-vous à disposition ?</label>
+        <select class="form-select" id="transport_disponible" name="transport_disponible" required>
+          <option value="" selected disabled>Choisir…</option>
+          <option value="Aucun">Aucun</option>
+          <option value="Voiture individuelle">Voiture individuelle</option>
+          <option value="Transports collectifs">Transports collectifs</option>
+          <option value="Les deux">Les deux</option>
+        </select>
+        <div class="invalid-feedback">Merci de choisir une réponse.</div>
+      </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="mb-4">
+      <legend class="titre-section">Votre souhait</legend>
+      <div class="row g-3">
+      <div class="col-md-6">
+        <fieldset>
+          <legend class="fs-6">Souhaitez-vous assister à une épreuve sportive ?</legend>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="souhaite_assister" id="souhaite_assister-0" value="Oui" required>
+            <label class="form-check-label" for="souhaite_assister-0">Oui</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="souhaite_assister" id="souhaite_assister-1" value="Non" required>
+            <label class="form-check-label" for="souhaite_assister-1">Non</label>
+          </div>
+        </fieldset>
+      </div>
+      </div>
+
+      <!-- Ce bloc est caché et désactivé tant que la réponse n'est pas « Oui » (voir le JS) -->
+      <fieldset id="bloc-projet" class="mt-3" hidden disabled>
+        <legend class="fs-6">Votre projet</legend>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="epreuve" class="form-label">Quelle épreuve ?</label>
+            <select class="form-select" id="epreuve" name="epreuve" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Athlétisme">Athlétisme</option>
+              <option value="Basketball">Basketball</option>
+              <option value="Cyclisme">Cyclisme</option>
+              <option value="Escrime">Escrime</option>
+              <option value="Football">Football</option>
+              <option value="Gymnastique">Gymnastique</option>
+              <option value="Handball">Handball</option>
+              <option value="Judo">Judo</option>
+              <option value="Natation">Natation</option>
+              <option value="Rugby">Rugby</option>
+              <option value="Tennis">Tennis</option>
+              <option value="Volleyball">Volleyball</option>
+              <option value="Équitation">Équitation</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="lieu" class="form-label">Où ?</label>
+            <select class="form-select" id="lieu" name="lieu" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Caen">Caen</option>
+              <option value="Rouen">Rouen</option>
+              <option value="Le Havre">Le Havre</option>
+              <option value="Paris">Paris</option>
+              <option value="Lille">Lille</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="organisateur" class="form-label">Qui organiserait le déplacement ?</label>
+            <select class="form-select" id="organisateur" name="organisateur" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="La mairie">La mairie</option>
+              <option value="Une association">Une association</option>
+              <option value="Une entreprise">Une entreprise</option>
+              <option value="Par mes propres moyens">Par mes propres moyens</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="nb_personnes" class="form-label">Nombre de personnes intéressées (vous compris)</label>
+            <input type="number" class="form-control" id="nb_personnes" name="nb_personnes" min="1" max="10" required>
+            <div class="invalid-feedback">Entrez un nombre entre 1 et 10.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="budget_max" class="form-label">Budget maximum par personne (€)</label>
+            <input type="number" class="form-control" id="budget_max" name="budget_max" min="0" max="1000" required>
+            <div class="invalid-feedback">Entrez un nombre entre 0 et 1000.</div>
+          </div>
+          <div class="col-md-6">
+            <fieldset>
+              <legend class="fs-6">Souhaitez-vous un logement collectif ?</legend>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="logement_collectif" id="logement_collectif-0" value="Oui" required>
+                <label class="form-check-label" for="logement_collectif-0">Oui</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="logement_collectif" id="logement_collectif-1" value="Non" required>
+                <label class="form-check-label" for="logement_collectif-1">Non</label>
+              </div>
+            </fieldset>
+          </div>
+          
+          <div class="col-md-6">
+              
+            <label for="mode_deplacement" class="form-label">Mode de déplacement souhaité</label>
+            <select class="form-select" id="mode_deplacement" name="mode_deplacement" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Voiture individuelle">Voiture individuelle</option>
+              <option value="Covoiturage">Covoiturage</option>
+              <option value="Autocar">Autocar</option>
+              <option value="Train">Train</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+        </div>
       </fieldset>
-    </form>
-  </main>
-</body>
+    </fieldset>
+
+    <button type="submit" class="btn btn-sae me-2">Envoyer mes réponses</button>
+    <button type="reset" class="btn btn-outline-secondary">Effacer</button>
+  </form>
+
+  <section id="resultat" class="alert alert-success mt-4" tabindex="-1" aria-live="polite" hidden></section>
+</main>
+
+        <script>
+
+        const form = document.getElementById("form-habitants");
+
+        </script>
+    </body>
+
 </html>
