@@ -3,14 +3,14 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);  /* rgba = couleur + transparence (0 à 1) */
 }
 
-header {
+.entete {
   padding: calc(var(--espace) * 3) 0;
   background-color: var(--bleu-fonce);
   color: var(--blanc);
   text-align: center;
 }
 
-h1 {
+.entete-titre {
   margin: 0;
   font-size: 2rem;
   font-weight: 700;
@@ -18,11 +18,11 @@ h1 {
 }
 
 @media (min-width: 768px) {
-  header {
+  .entete {
     padding: calc(var(--espace) * 5) 0;
   }
 
-  h1 {
+  .entete-titre {
     font-size: 3rem;
   }
 }

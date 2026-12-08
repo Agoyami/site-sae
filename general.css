@@ -10,11 +10,7 @@
   --largeur-max: 960px;
 }
 
-*, *::before, *::after {
-  box-sizing: border-box;          /* le padding est compris dans la largeur */
-}
-
-body {
+.page {
   display: flex;
   flex-direction: column;
   min-height: 100vh;               /* 100vh = toute la hauteur de l'écran */
@@ -25,8 +21,8 @@ body {
   line-height: 1.6;
 }
 
-.container {
-  width: 100%;                     /* sinon le main rétrécit dans le body en flexbox */
+.conteneur {
+  width: 100%;                     /* sinon le contenu rétrécit dans la page en flexbox */
   max-width: var(--largeur-max);
   margin-left: auto;
   margin-right: auto;
@@ -34,13 +30,13 @@ body {
   padding-right: var(--espace);
 }
 
-main {
-  flex: 1;                         /* prend toute la place libre : pousse le footer en bas */
+.contenu {
+  flex: 1;                         /* prend toute la place libre : pousse le pied de page en bas */
   padding-top: calc(var(--espace) * 3);   /* calc() = calcul : 3 × 1rem */
   padding-bottom: calc(var(--espace) * 3);
 }
 
-h2 {
+.titre-section {
   margin: 0 0 var(--espace);       /* haut, côtés, bas : espace seulement en dessous */
   padding-left: 0.75rem;
   border-left: 5px solid var(--rouge);
@@ -50,9 +46,16 @@ h2 {
   color: var(--bleu);
 }
 
+.sous-titre {
+  margin: calc(var(--espace) * 2) 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--bleu-fonce);
+}
+
 /* media query : s'applique seulement si l'écran fait au moins 768px de large */
 @media (min-width: 768px) {
-  h2 {
+  .titre-section {
     font-size: 1.75rem;
   }
 }
