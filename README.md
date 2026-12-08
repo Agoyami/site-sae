@@ -152,8 +152,9 @@ Groupe E, BUT Informatique 1re année
 
 | Nom | Prénom | TD |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Finger-Petit | Thomas | TD3 |
+| Peugeot | Clément | TD3 |
+| Gautherie | Maéline | TD3 |
+| Godard | Léo | TD3 |
+| Piot | Gabriel | TD3 |
 
