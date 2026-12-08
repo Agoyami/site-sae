@@ -157,12 +157,3 @@ Groupe E, BUT Informatique 1re année
 |  |  |  |
 |  |  |  |
 
-## Travail collaboratif
-
-Le projet est versionné avec Git et hébergé sur GitHub (`Agoyami/site-sae`) :
-
-```bash
-git remote add origin git@github.com:Agoyami/site-sae.git
-git pull --no-rebase --allow-unrelated-histories --no-edit origin <branche>
-git push -u origin <branche>
-```
