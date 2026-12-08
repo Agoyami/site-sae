@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caractéristiques de la participation aux compétitions sportives</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/partie_administration_stats.css">
+</head>
+<body>
+    <header class="header-hero">
+        <nav class="barre-nav">
+            <!-- classes Bootstrap :
+                d-flex = éléments côte à côte
+                flex-wrap = passent à la ligne si l'écran est trop petit
+                justify-content-center = centrés
+                gap-2 = espace entre les boutons
+                py-2 = marge intérieure en haut et en bas -->
+            <div class="container d-flex flex-wrap justify-content-center gap-2 py-2">
+
+            <!-- btn-light = bouton blanc plein : c'est la page actuelle -->
+            <a href="../index.html" class="btn btn-light btn-sm">Accueil</a>
+            </div>
+        </nav>
+    </header>
+    <main id="contenu-principal" class="container">
+    <section class="hero-admin" aria-labelledby="titre-admin">
+        <p class="sur-titre">Résultats consolidés de l'enquête terrain</p>
+        <h1 id="titre-admin">Analyse croisée des flux, des coûts et des émissions de CO₂</h1>
+        <p class="chapo">
+        Cette interface restitue les données issues de la base d'enquête afin d'éclairer les
+        décisions publiques sur la prise en charge des transports et la réduction de l'empreinte
+        carbone des événements sportifs.
+        </p>
+
+        <ul class="echantillon-grille">
+        <li class="echantillon-carte">
+            <span class="echantillon-valeur">53</span>
+            <span class="echantillon-libelle">Mairies interrogées</span>
+        </li>
+        <li class="echantillon-carte">
+            <span class="echantillon-valeur">160</span>
+            <span class="echantillon-libelle">Associations sportives</span>
+        </li>
+        <li class="echantillon-carte">
+            <span class="echantillon-valeur">140</span>
+            <span class="echantillon-libelle">Entreprises locales</span>
+        </li>
+        <li class="echantillon-carte">
+            <span class="echantillon-valeur">800</span>
+            <span class="echantillon-libelle">Habitants sondés</span>
+        </li>
+        </ul>
+    </section>
+
+    <section class="section-tcd" aria-labelledby="titre-tcd">
+        <h2 id="titre-tcd">Tableaux croisés dynamiques</h2>
+
+        <div class="tcd-liste">
+        <div class="carte-tcd">
+            <div class="carte-tcd-entete">
+            <h3>Spectateurs, coûts, CO₂ et budget moyen par mode de transport</h3>
+            <span class="badge-source">Flux Spectateurs</span>
+            </div>
+            <img
+            src="../img/tabdynamique1.png"
+            alt="Tableau croisé dynamique présentant le nombre de spectateurs, le coût total estimé, les émissions de CO2 aller-retour et le budget moyen par personne selon le mode de transport"
+            />
+        </div>
+
+        <div class="carte-tcd">
+            <div class="carte-tcd-entete">
+            <h3>Répartition des flux par cible et mode de transport</h3>
+            <span class="badge-source">Flux Spectateurs</span>
+            </div>
+            <img
+            src="../img/tabdynamique2.png"
+            alt="Tableau croisé dynamique croisant les cibles Association, Entreprise, Habitant et Mairie avec les modes de transport"
+            />
+        </div>
+
+        <div class="carte-tcd">
+            <div class="carte-tcd-entete">
+            <h3>Offre de transport et véhicules mobilisables par type de commune</h3>
+            <span class="badge-source">Mairies</span>
+            </div>
+            <img
+            src="../img/tabdynamique3.png"
+            alt="Tableau croisé dynamique présentant les communes par type (Bourg, Rurale, Urbaine) avec les équipements de transport et véhicules mobilisables"
+            />
+        </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <div class="container">
+        <p>SAÉ S1 456 - BUT Informatique - Groupe E</p>
+        </div>
+    </footer>
+</body>
+</html>

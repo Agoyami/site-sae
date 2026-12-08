@@ -1,0 +1,154 @@
+/* ==========================================================================
+   Page Administration — Styles spécifiques
+   ========================================================================== */
+
+.hero-admin {
+  padding: calc(var(--espace) * 1.5);
+  background-color: var(--blanc);
+  border: 1px solid rgba(0, 0, 145, 0.16);
+  border-left: 5px solid var(--bleu);
+  border-radius: 10px;
+}
+
+.sur-titre {
+  margin: 0 0 calc(var(--espace) * 0.4);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--rouge);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-admin h1 {
+  margin: 0 0 calc(var(--espace) * 0.75);
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--bleu-fonce);
+}
+
+.chapo {
+  margin: 0;
+  font-size: 1rem;
+  color: #4a4a68;
+}
+
+.echantillon-grille {
+  list-style: none;
+  margin: calc(var(--espace) * 1.5) 0 0;
+  padding: calc(var(--espace) * 1.25) 0 0;
+  border-top: 1px solid rgba(0, 0, 145, 0.12);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: calc(var(--espace) * 0.75);
+}
+
+.echantillon-carte {
+  background-color: var(--couleur-fond);
+  border: 1px solid rgba(0, 0, 145, 0.14);
+  border-radius: 8px;
+  padding: calc(var(--espace) * 0.85) var(--espace);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.echantillon-valeur {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--bleu);
+}
+
+.echantillon-libelle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--couleur-texte);
+}
+
+.section-tcd {
+  margin-top: calc(var(--espace) * 2.5);
+}
+
+.tcd-liste {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: calc(var(--espace) * 1.5);
+  margin-top: calc(var(--espace) * 1.25);
+}
+
+.carte-tcd {
+  background-color: var(--blanc);
+  border: 1px solid rgba(0, 0, 145, 0.16);
+  border-radius: 10px;
+  padding: calc(var(--espace) * 1.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 96, 0.04);
+}
+
+.carte-tcd-entete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: var(--espace);
+}
+
+.carte-tcd-entete h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--bleu-fonce);
+}
+
+.badge-source {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--bleu);
+  background-color: var(--couleur-fond);
+  border: 1px solid rgba(0, 0, 145, 0.18);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+.carte-tcd img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(0, 0, 145, 0.14);
+  border-radius: 6px;
+}
+
+@media (min-width: 768px) {
+  .hero-admin {
+    padding: calc(var(--espace) * 2);
+  }
+
+  .hero-admin h1 {
+    font-size: 2.15rem;
+  }
+
+  .chapo {
+    font-size: 1.05rem;
+  }
+
+  .echantillon-grille {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--espace);
+  }
+
+  .carte-tcd {
+    padding: calc(var(--espace) * 1.5);
+  }
+
+  .carte-tcd-entete h3 {
+    font-size: 1.15rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .echantillon-grille {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
