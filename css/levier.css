@@ -1,0 +1,53 @@
+:root {
+    --bleu: #0b6b66; 
+    --rouge: #b23a0e;
+    --fond: #ffffff;
+    --bordure: #c9d3d8
+}
+
+.ligne {
+    display: flex; 
+    justify-content: space-between; 
+}
+.barre {
+    height: 14px; 
+    background: var(--bleu); 
+    border-radius: 3px; 
+    margin: 3px 0 12px; 
+}
+.barre-max {
+    background: var(--rouge); 
+}
+
+.lieu{
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.velos{
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.reduc{
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.mesure{
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.mesure h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}

@@ -1,0 +1,20 @@
+.ligne-stat {
+    margin-bottom: 20px;
+}
+
+.barre {
+    background-color: lightgray;
+    width: 100%;
+    height: 15px;
+}
+
+.progression {
+    background-color: steelblue;
+    height: 15px;
+}
+
+.progression85 { width: 85%; }
+.progression80 { width: 80%; }
+.progression72 { width: 72%; }
+.progression67 { width: 67%; }
+.progression57 { width: 57%; }

@@ -1,0 +1,256 @@
+/* ==========================================================================
+   1. Variables & base mobile-first (écrans < 640px)
+   ========================================================================== */
+:root {
+  --bg: #ffffff;
+  --surface: #f7f9fb;
+  --text: #18202a;
+  --muted: #4b5a6b;
+  --accent: #0f52ba;
+  --border: #dce3ec;
+  --radius: 10px;
+}
+
+#contenu-principal {
+  width: 100%;
+  max-width: 1040px;
+  margin-inline: auto;
+  padding: 1.5rem 1rem 3rem;
+  color: var(--text);
+  background: var(--bg);
+  font-size: 1rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* En-tête éditorial */
+.hero-pratique {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.sur-titre {
+  margin: 0 0 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+h1 {
+  margin: 0 0 0.6rem;
+  font-size: 1.65rem;
+  line-height: 1.2;
+}
+
+.chapo {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+/* Sections & titres */
+section {
+  margin-top: 2rem;
+}
+
+h2 {
+  margin: 0 0 0.65rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+ul,
+ol {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+}
+
+li + li {
+  margin-top: 0.3rem;
+}
+
+/* KPIs : 1 colonne par défaut sur mobile */
+.kpis-grille {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.kpi-carte {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.kpi-valeur {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.15;
+}
+
+.kpi-libelle {
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.kpi-source {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+
+/* Blocs multi-colonnes : empilés sur mobile */
+.deux-colonnes,
+.trois-colonnes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+/* Encadré */
+.encadre-note {
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  background: var(--surface);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 0.92rem;
+}
+
+.encadre-note p {
+  margin: 0;
+}
+
+/* Tableau : défilement horizontal fluide sur petit écran */
+.tableau-conteneur {
+  margin: 1.25rem 0 0;
+  overflow-x: auto;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+thead th {
+  background: var(--surface);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   2. Tablette (à partir de 640px)
+   ========================================================================== */
+@media (min-width: 640px) {
+  #contenu-principal {
+    padding: 2rem 1.5rem 3.5rem;
+  }
+
+  h1 {
+    font-size: 2.05rem;
+  }
+
+  .chapo {
+    font-size: 1.05rem;
+  }
+
+  .kpis-grille {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .deux-colonnes {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .trois-colonnes {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* ==========================================================================
+   3. Ordinateur / grand écran (à partir de 1024px)
+   ========================================================================== */
+@media (min-width: 1024px) {
+  #contenu-principal {
+    padding: 2.5rem 2rem 4rem;
+  }
+
+  h1 {
+    font-size: 2.45rem;
+  }
+
+  section {
+    margin-top: 2.75rem;
+  }
+
+  h2 {
+    font-size: 1.45rem;
+  }
+
+  .kpis-grille {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .kpi-valeur {
+    font-size: 1.85rem;
+  }
+
+  .kpi-source {
+    margin-top: auto;
+  }
+
+  .trois-colonnes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  table {
+    min-width: 0;
+    font-size: 0.95rem;
+  }
+
+  th,
+  td {
+    padding: 0.75rem 0.9rem;
+  }
+}
