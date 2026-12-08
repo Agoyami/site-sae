@@ -1,0 +1,16 @@
+.titre-section {
+  font-size: 1.25rem;
+  color: var(--bleu);
+}
+
+.btn-sae {
+  background: var(--bleu);
+  border-color: var(--bleu);
+  color: var(--blanc);
+}
+
+.btn-sae:hover, .btn-sae:focus {
+  background: var(--bleu-fonce);
+  border-color: var(--bleu-fonce);
+  color: var(--blanc);
+}

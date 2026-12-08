@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questionnaire entreprises et associations – Voyage vers une manifestation sportive</title>
+  <meta name="description" content="Entreprises et associations : dites-nous si vous organisez un voyage pour assister à une épreuve sportive, et comment (transport, budget, financement).">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../css/general.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/questionnaire.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/footer.css">
+      
+</head>
+<body>
+
+<nav class="barre-nav">
+
+  <div class="conteneur d-flex flex-wrap justify-content-center gap-2 py-2">
+
+    <a href="index.html" class="btn btn-light btn-sm">Accueil</a>
+
+    <!-- menu déroulant -->
+    <div class="dropdown">
+
+      <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Externalités
+      </button>
+      <!-- la liste est cachée tant qu'on n'a pas cliqué -->
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="externalite-environnementale.html">Environnementales</a></li>
+        <li><a class="dropdown-item" href="externalite-sociale.html">Sociales</a></li>
+        <li><a class="dropdown-item" href="externalite-economique.html">Économiques</a></li>
+      </ul>
+    </div>
+
+    <a href="reglementation.html" class="btn btn-outline-light btn-sm">Réglementation</a>
+
+    <!-- pareil pour questionnaires -->
+    <div class="dropdown">
+      <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Questionnaires
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="questionnaire1.html">Questionnaire 1</a></li>
+        <li><a class="dropdown-item" href="questionnaire2.html">Questionnaire 2</a></li>
+        <li><a class="dropdown-item" href="questionnaire3.html">Questionnaire 3</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <main class="container py-4">
+    <h1 class="h2">Questionnaire : entreprises et associations</h1>
+    <p>Quelques minutes pour nous dire si votre organisation envisage un voyage pour assister à une épreuve sportive, et comment. Tous les champs affichés sont obligatoires.</p>
+
+    <form id="form-organisation" class="needs-validation" novalidate>
+
+      <fieldset class="mb-4">
+        <legend class="titre-section">Votre organisation</legend>
+        <div class="row g-3">
+        <div class="col-md-6">
+          <fieldset>
+            <legend class="fs-6">Vous représentez :</legend>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="type_organisation" id="type_organisation-0" value="Entreprise" required>
+              <label class="form-check-label" for="type_organisation-0">Entreprise</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="type_organisation" id="type_organisation-1" value="Association" required>
+              <label class="form-check-label" for="type_organisation-1">Association</label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="col-md-6">
+          <label for="nom" class="form-label">Nom de votre organisation</label>
+          <input type="text" class="form-control" id="nom" name="nom" minlength="2" required>
+          <div class="invalid-feedback">Merci de renseigner ce champ.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="commune" class="form-label">Commune</label>
+          <select class="form-select" id="commune" name="commune" required>
+            <option value="" selected disabled>Choisir…</option>
+            <option value="Belle Vie en Auge">Belle Vie en Auge</option>
+            <option value="Beuvillers">Beuvillers</option>
+            <option value="La Boissière">La Boissière</option>
+            <option value="Cambremer">Cambremer</option>
+            <option value="Castillon-en-Auge">Castillon-en-Auge</option>
+            <option value="Cernay">Cernay</option>
+            <option value="Coquainvilliers">Coquainvilliers</option>
+            <option value="Cordebugle">Cordebugle</option>
+            <option value="Courtonne-la-Meurdrac">Courtonne-la-Meurdrac</option>
+            <option value="Courtonne-les-Deux-Églises">Courtonne-les-Deux-Églises</option>
+            <option value="Fauguernon">Fauguernon</option>
+            <option value="Firfol">Firfol</option>
+            <option value="La Folletière-Abenon">La Folletière-Abenon</option>
+            <option value="Fumichon">Fumichon</option>
+            <option value="Glos">Glos</option>
+            <option value="Hermival-les-Vaux">Hermival-les-Vaux</option>
+            <option value="L&#x27;Hôtellerie">L&#x27;Hôtellerie</option>
+            <option value="La Houblonnière">La Houblonnière</option>
+            <option value="Lessard-et-le-Chêne">Lessard-et-le-Chêne</option>
+            <option value="Lisieux">Lisieux</option>
+            <option value="Lisores">Lisores</option>
+            <option value="Livarot-Pays-d&#x27;Auge">Livarot-Pays-d&#x27;Auge</option>
+            <option value="Marolles">Marolles</option>
+            <option value="Méry-Bissières-en-Auge">Méry-Bissières-en-Auge</option>
+            <option value="Le Mesnil-Eudes">Le Mesnil-Eudes</option>
+            <option value="Le Mesnil-Guillaume">Le Mesnil-Guillaume</option>
+            <option value="Le Mesnil-Simon">Le Mesnil-Simon</option>
+            <option value="Mézidon Vallée d&#x27;Auge">Mézidon Vallée d&#x27;Auge</option>
+            <option value="Les Monceaux">Les Monceaux</option>
+            <option value="Montreuil-en-Auge">Montreuil-en-Auge</option>
+            <option value="Moyaux">Moyaux</option>
+            <option value="Notre-Dame-de-Livaye">Notre-Dame-de-Livaye</option>
+            <option value="Notre-Dame-d&#x27;Estrées-Corbon">Notre-Dame-d&#x27;Estrées-Corbon</option>
+            <option value="Orbec">Orbec</option>
+            <option value="Ouilly-du-Houley">Ouilly-du-Houley</option>
+            <option value="Ouilly-le-Vicomte">Ouilly-le-Vicomte</option>
+            <option value="Le Pin">Le Pin</option>
+            <option value="Le Pré-d&#x27;Auge">Le Pré-d&#x27;Auge</option>
+            <option value="Prêtreville">Prêtreville</option>
+            <option value="Rocques">Rocques</option>
+            <option value="Saint-Denis-de-Mailloc">Saint-Denis-de-Mailloc</option>
+            <option value="Saint-Désir">Saint-Désir</option>
+            <option value="Saint-Germain-de-Livet">Saint-Germain-de-Livet</option>
+            <option value="Saint-Jean-de-Livet">Saint-Jean-de-Livet</option>
+            <option value="Saint-Martin-de-Bienfaite-la-Cressonnière">Saint-Martin-de-Bienfaite-la-Cressonnière</option>
+            <option value="Saint-Martin-de-la-Lieue">Saint-Martin-de-la-Lieue</option>
+            <option value="Saint-Martin-de-Mailloc">Saint-Martin-de-Mailloc</option>
+            <option value="Saint-Ouen-le-Pin">Saint-Ouen-le-Pin</option>
+            <option value="Saint-Pierre-des-Ifs">Saint-Pierre-des-Ifs</option>
+            <option value="Saint-Pierre-en-Auge">Saint-Pierre-en-Auge</option>
+            <option value="Val-de-Vie">Val-de-Vie</option>
+            <option value="Valorbiquet">Valorbiquet</option>
+            <option value="La Vespière-Friardel">La Vespière-Friardel</option>
+          </select>
+          <div class="invalid-feedback">Merci de choisir une réponse.</div>
+        </div>
+        </div>
+
+        <!-- Un seul de ces deux blocs est visible, selon le choix « Entreprise / Association » -->
+        <fieldset id="bloc-entreprise" class="mt-3" hidden disabled>
+          <legend class="fs-6">Votre entreprise</legend>
+          <div class="row g-3">
+          <div class="col-md-6">
+            <label for="secteur_activite" class="form-label">Secteur d'activité</label>
+            <select class="form-select" id="secteur_activite" name="secteur_activite" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Agriculture">Agriculture</option>
+              <option value="Agroalimentaire">Agroalimentaire</option>
+              <option value="BTP">BTP</option>
+              <option value="Commerce">Commerce</option>
+              <option value="Hôtellerie-restauration">Hôtellerie-restauration</option>
+              <option value="Industrie">Industrie</option>
+              <option value="Santé / social">Santé / social</option>
+              <option value="Services aux entreprises">Services aux entreprises</option>
+              <option value="Transport / logistique">Transport / logistique</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="nb_salaries" class="form-label">Nombre de salariés</label>
+            <input type="number" class="form-control" id="nb_salaries" name="nb_salaries" min="1" max="5000" required>
+            <div class="invalid-feedback">Entrez un nombre entre 1 et 5000.</div>
+          </div>
+          </div>
+        </fieldset>
+
+        <fieldset id="bloc-association" class="mt-3" hidden disabled>
+          <legend class="fs-6">Votre association</legend>
+          <div class="row g-3">
+          <div class="col-md-6">
+            <label for="type_association" class="form-label">Type d'association</label>
+            <select class="form-select" id="type_association" name="type_association" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Culture et loisirs">Culture et loisirs</option>
+              <option value="Jeunesse et éducation">Jeunesse et éducation</option>
+              <option value="Seniors et solidarité">Seniors et solidarité</option>
+              <option value="Sport">Sport</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="discipline_principale" class="form-label">Discipline principale</label>
+            <select class="form-select" id="discipline_principale" name="discipline_principale" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Athlétisme">Athlétisme</option>
+              <option value="Badminton">Badminton</option>
+              <option value="Basketball">Basketball</option>
+              <option value="Cyclisme">Cyclisme</option>
+              <option value="Football">Football</option>
+              <option value="Gymnastique">Gymnastique</option>
+              <option value="Handball">Handball</option>
+              <option value="Judo">Judo</option>
+              <option value="Natation">Natation</option>
+              <option value="Pétanque">Pétanque</option>
+              <option value="Randonnée">Randonnée</option>
+              <option value="Rugby">Rugby</option>
+              <option value="Tennis">Tennis</option>
+              <option value="Tennis de table">Tennis de table</option>
+              <option value="Volleyball">Volleyball</option>
+              <option value="Équitation">Équitation</option>
+              <option value="Non sportive">Non sportive</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="nb_adherents" class="form-label">Nombre d'adhérents</label>
+            <input type="number" class="form-control" id="nb_adherents" name="nb_adherents" min="1" max="5000" required>
+            <div class="invalid-feedback">Entrez un nombre entre 1 et 5000.</div>
+          </div>
+          </div>
+        </fieldset>
+      </fieldset>
+
+      <fieldset class="mb-4">
+        <legend class="titre-section">Votre projet de voyage</legend>
+        <div class="row g-3">
+        <div class="col-md-6">
+          <fieldset>
+            <legend class="fs-6">Organisez-vous (ou envisagez-vous) un voyage pour assister à une épreuve ?</legend>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="organise_voyage" id="organise_voyage-0" value="Oui" required>
+              <label class="form-check-label" for="organise_voyage-0">Oui</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="organise_voyage" id="organise_voyage-1" value="Non" required>
+              <label class="form-check-label" for="organise_voyage-1">Non</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="organise_voyage" id="organise_voyage-2" value="Peut-être" required>
+              <label class="form-check-label" for="organise_voyage-2">Peut-être</label>
+            </div>
+          </fieldset>
+        </div>
+        </div>
+
+        <!-- Affiché seulement si la réponse est « Oui » ou « Peut-être » -->
+        <fieldset id="bloc-voyage" class="mt-3" hidden disabled>
+          <legend class="fs-6">Détails du voyage</legend>
+          <div class="row g-3">
+          <div class="col-md-6">
+            <label for="nb_voyages" class="form-label">Nombre de voyages envisagés</label>
+            <input type="number" class="form-control" id="nb_voyages" name="nb_voyages" min="1" max="3" required>
+            <div class="invalid-feedback">Entrez un nombre entre 1 et 3.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="epreuve" class="form-label">Quelle épreuve ?</label>
+            <select class="form-select" id="epreuve" name="epreuve" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Athlétisme">Athlétisme</option>
+              <option value="Basketball">Basketball</option>
+              <option value="Cyclisme">Cyclisme</option>
+              <option value="Escrime">Escrime</option>
+              <option value="Football">Football</option>
+              <option value="Gymnastique">Gymnastique</option>
+              <option value="Handball">Handball</option>
+              <option value="Judo">Judo</option>
+              <option value="Natation">Natation</option>
+              <option value="Rugby">Rugby</option>
+              <option value="Tennis">Tennis</option>
+              <option value="Volleyball">Volleyball</option>
+              <option value="Équitation">Équitation</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="lieu" class="form-label">Où ?</label>
+            <select class="form-select" id="lieu" name="lieu" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Caen">Caen</option>
+              <option value="Rouen">Rouen</option>
+              <option value="Le Havre">Le Havre</option>
+              <option value="Paris">Paris</option>
+              <option value="Lille">Lille</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="nb_personnes" class="form-label">Nombre de personnes intéressées</label>
+            <input type="number" class="form-control" id="nb_personnes" name="nb_personnes" min="1" max="1000" required>
+            <div class="invalid-feedback">Entrez un nombre entre 1 et 1000.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="mode_transport_envisage" class="form-label">Mode de transport envisagé</label>
+            <select class="form-select" id="mode_transport_envisage" name="mode_transport_envisage" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="Autocar">Autocar</option>
+              <option value="Covoiturage">Covoiturage</option>
+              <option value="Minibus">Minibus</option>
+              <option value="Train">Train</option>
+            </select>
+            <div class="invalid-feedback">Merci de choisir une réponse.</div>
+          </div>
+          <div class="col-md-6">
+            <fieldset>
+              <legend class="fs-6">Un logement sur place est-il nécessaire ?</legend>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="logement_sur_place" id="logement_sur_place-0" value="Oui" required>
+                <label class="form-check-label" for="logement_sur_place-0">Oui</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="logement_sur_place" id="logement_sur_place-1" value="Non" required>
+                <label class="form-check-label" for="logement_sur_place-1">Non</label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="col-md-6">
+            <label for="budget_par_personne" class="form-label">Budget par personne (€)</label>
+            <input type="number" class="form-control" id="budget_par_personne" name="budget_par_personne" min="0" max="1000" required>
+            <div class="invalid-feedback">Entrez un nombre entre 0 et 1000.</div>
+          </div>
+          </div>
+
+          <!-- Mêmes questions, mais les réponses proposées dépendent du type d'organisation -->
+          <fieldset id="voyage-entreprise" class="mt-3" hidden disabled>
+            <legend class="fs-6">Côté entreprise</legend>
+            <div class="row g-3">
+            <div class="col-md-6">
+              <label for="public_vise_entreprise" class="form-label">Public visé</label>
+              <select class="form-select" id="public_vise_entreprise" name="public_vise" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option value="Salariés">Salariés</option>
+                <option value="Salariés et familles">Salariés et familles</option>
+                <option value="Clients / partenaires">Clients / partenaires</option>
+              </select>
+              <div class="invalid-feedback">Merci de choisir une réponse.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="transport_dispo_entreprise" class="form-label">Moyen de transport disponible</label>
+              <select class="form-select" id="transport_dispo_entreprise" name="moyen_transport_disponible" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option value="Aucun">Aucun</option>
+                <option value="Autocar loué">Autocar loué</option>
+                <option value="Minibus / véhicule de société">Minibus / véhicule de société</option>
+                <option value="Véhicules personnels des salariés">Véhicules personnels des salariés</option>
+              </select>
+              <div class="invalid-feedback">Merci de choisir une réponse.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="financement_entreprise" class="form-label">Financement principal</label>
+              <select class="form-select" id="financement_entreprise" name="financement_principal" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option value="Budget de l&#x27;entreprise">Budget de l&#x27;entreprise</option>
+                <option value="Budget du CSE / action sociale">Budget du CSE / action sociale</option>
+                <option value="Participation des salariés">Participation des salariés</option>
+                <option value="Sponsoring / mécénat">Sponsoring / mécénat</option>
+              </select>
+              <div class="invalid-feedback">Merci de choisir une réponse.</div>
+            </div>
+            </div>
+          </fieldset>
+
+          <fieldset id="voyage-association" class="mt-3" hidden disabled>
+            <legend class="fs-6">Côté association</legend>
+            <div class="row g-3">
+            <div class="col-md-6">
+              <label for="public_vise_association" class="form-label">Public visé</label>
+              <select class="form-select" id="public_vise_association" name="public_vise" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option value="Adultes">Adultes</option>
+                <option value="Familles">Familles</option>
+                <option value="Jeunes (moins de 18 ans)">Jeunes (moins de 18 ans)</option>
+                <option value="Seniors">Seniors</option>
+                <option value="Tous publics">Tous publics</option>
+              </select>
+              <div class="invalid-feedback">Merci de choisir une réponse.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="transport_dispo_association" class="form-label">Moyen de transport disponible</label>
+              <select class="form-select" id="transport_dispo_association" name="moyen_transport_disponible" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option value="Aucun">Aucun</option>
+                <option value="Autocar loué">Autocar loué</option>
+                <option value="Minibus de l&#x27;association">Minibus de l&#x27;association</option>
+                <option value="Véhicules personnels">Véhicules personnels</option>
+              </select>
+              <div class="invalid-feedback">Merci de choisir une réponse.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="financement_association" class="form-label">Financement principal</label>
+              <select class="form-select" id="financement_association" name="financement_principal" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option value="Cotisations des adhérents">Cotisations des adhérents</option>
+                <option value="Manifestations (buvette, tombola)">Manifestations (buvette, tombola)</option>
+                <option value="Participation des participants">Participation des participants</option>
+                <option value="Sponsoring / mécénat">Sponsoring / mécénat</option>
+                <option value="Subvention communale">Subvention communale</option>
+                <option value="Subvention régionale / départementale">Subvention régionale / départementale</option>
+              </select>
+              <div class="invalid-feedback">Merci de choisir une réponse.</div>
+            </div>
+            </div>
+          </fieldset>
+        </fieldset>
+      </fieldset>
+
+      <button type="submit" class="btn btn-sae me-2">Envoyer mes réponses</button>
+      <button type="reset" class="btn btn-outline-secondary">Effacer</button>
+    </form>
+
+  </main>
+
+  <script src="../js/questionnaire_entreprise.js"></script>
+
+  <footer class="pied-de-page">
+    <div class="conteneur">
+      <p class="pied-de-page-texte">SAÉ S1 456 - BUT Informatique - Groupe E</p>
+    </div>
+  </footer>
+  
+</body>
+</html>
